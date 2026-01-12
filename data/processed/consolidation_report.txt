@@ -1,0 +1,74 @@
+================================================================================
+QBO TRANSACTION CATEGORY CONSOLIDATION REPORT
+================================================================================
+Generated: 2025-10-06 13:03:22
+
+SUMMARY STATISTICS
+----------------------------------------
+Original categories: 27,180
+Consolidated categories: 4,699
+Reduction ratio: 5.8:1
+
+COVERAGE ANALYSIS
+----------------------------------------
+Top  10 categories cover: 38.8% of transactions
+Top  50 categories cover: 64.5% of transactions
+Top 100 categories cover: 73.9% of transactions
+Top 200 categories cover: 81.5% of transactions
+Top 300 categories cover: 84.5% of transactions
+Top 400 categories cover: 86.2% of transactions
+Top 500 categories cover: 87.4% of transactions
+
+CONSOLIDATION BY METHOD
+----------------------------------------
+batch_classification     : 22,180 categories
+other_category           : 3,984 categories
+kept_as_is               : 975 categories
+fuzzy_match              : 25 categories
+semantic_group           : 16 categories
+
+TOP 30 CONSOLIDATED CATEGORIES
+----------------------------------------
+ 1. Other - Numeric                             885,672 (12.79%)
+ 2. Vendor                                      457,695 ( 6.61%)
+ 3. Other - Miscellaneous                       339,624 ( 4.90%)
+ 4. Supplies and materials COGS                 181,954 ( 2.63%)
+ 5. Ask Client Expenses                         170,349 ( 2.46%)
+ 6. Taxes & Fees                                168,338 ( 2.43%)
+ 7. Ask Client                                  127,725 ( 1.84%)
+ 8. 5                                           127,287 ( 1.84%)
+ 9. Office Supplies                             113,546 ( 1.64%)
+10. Sales                                       112,179 ( 1.62%)
+11. Meals & Entertainment                       108,616 ( 1.57%)
+12. Gas & Fuel                                  106,266 ( 1.53%)
+13. Shareholder Distributions                    98,969 ( 1.43%)
+14. Supplies & Materials                         82,401 ( 1.19%)
+15. Software and Apps                            70,942 ( 1.02%)
+16. 1150040006                                   62,111 ( 0.90%)
+17. Payroll & Benefits                           54,436 ( 0.79%)
+18. Dues and subscriptions                       54,301 ( 0.78%)
+19. Square Income                                54,009 ( 0.78%)
+20. Meals and entertainment                      53,279 ( 0.77%)
+21. 40                                           52,768 ( 0.76%)
+22. 17                                           51,820 ( 0.75%)
+23. 1150040004                                   49,338 ( 0.71%)
+24. Bank Charges & Fees                          48,510 ( 0.70%)
+25. Vagaro Income                                48,097 ( 0.69%)
+26. 13                                           47,440 ( 0.69%)
+27. Vehicle Repair & Maintenance                 44,959 ( 0.65%)
+28. Supplies & Materials - COGS                  43,061 ( 0.62%)
+29. Advertising & Marketing                      40,799 ( 0.59%)
+30. Software & Apps                              40,793 ( 0.59%)
+
+Numeric categories found: 12301 (review recommended)
+
+RECOMMENDATIONS
+----------------------------------------
+1. Review 'Other' categories for potential sub-grouping
+2. Validate semantic groupings with domain experts
+3. Consider merging similar consolidated categories
+4. Review numeric categories for data quality issues
+
+================================================================================
+END OF REPORT
+================================================================================

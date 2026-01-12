@@ -1,0 +1,106 @@
+ROBUST CSV LOADER - ERROR REPORT
+================================================================================
+Generated: 2025-10-06T22:00:29.254952
+
+
+OVERSIZED ROWS (>28 columns): 5,644,531
+--------------------------------------------------------------------------------
+Row 7,034: 33 columns
+  Sample: ['Appler Card', '1150040018', '', '', '']
+
+Row 7,035: 33 columns
+  Sample: ['Farmers Insurance Checking....6200)', '1150040019', '', '', '']
+
+Row 7,036: 33 columns
+  Sample: ['Farmers Insurance Checking....6200)', '1150040019', '', '', '']
+
+Row 7,037: 33 columns
+  Sample: ['Metro Credit Union Checking...09', '1150040000', '', '', '']
+
+Row 7,038: 33 columns
+  Sample: ['Metro Credit Union Checking...09', '1150040000', '', '', '']
+
+Row 7,039: 33 columns
+  Sample: ['Metro Credit Union Checking...09', '1150040000', '', '', '']
+
+Row 7,040: 33 columns
+  Sample: ['Metro Credit Union Checking...09', '1150040000', '', '', '']
+
+Row 7,041: 33 columns
+  Sample: ['Metro Credit Union Checking...09', '1150040000', '', '', '']
+
+Row 7,042: 33 columns
+  Sample: ['Metro Credit Union Checking...09', '1150040000', '', '', '']
+
+Row 7,043: 33 columns
+  Sample: ['Metro Credit Union Checking...09', '1150040000', '', '', '']
+
+
+UNDERSIZED ROWS (<28 columns): 730,734
+--------------------------------------------------------------------------------
+Row 17,076: 27 columns
+  Sample: ['BOA Checking 2267', '1150040000', 'United States Dollar', 'USD', '', '', 'Aff Zill', 'Vendor', '34
+
+Row 17,077: 27 columns
+  Sample: ['BOA Checking 2267', '1150040000', 'United States Dollar', 'USD', '', '', 'Legal Order', 'Vendor', 
+
+Row 17,078: 27 columns
+  Sample: ['BOA Checking 2267', '1150040000', 'United States Dollar', 'USD', '', '', 'Legal Order', 'Vendor', 
+
+Row 17,079: 27 columns
+  Sample: ['BOA Checking 2267', '1150040000', 'United States Dollar', 'USD', '', '', 'Aff Zill', 'Vendor', '34
+
+Row 17,080: 27 columns
+  Sample: ['BOA Checking 2267', '1150040000', 'United States Dollar', 'USD', '', '', 'HONEY Y LEE', 'Vendor', 
+
+Row 17,081: 27 columns
+  Sample: ['BOA Checking 2267', '1150040000', 'United States Dollar', 'USD', '', '', 'HONEY Y LEE', 'Vendor', 
+
+Row 17,082: 27 columns
+  Sample: ['BOA Checking 2267', '1150040000', 'United States Dollar', 'USD', '', '', 'HONEY Y LEE', 'Vendor', 
+
+Row 17,083: 27 columns
+  Sample: ['BOA Checking 2267', '1150040000', 'United States Dollar', 'USD', '', '', 'HONEY Y LEE', 'Vendor', 
+
+Row 17,084: 27 columns
+  Sample: ['BOA Checking 2267', '1150040000', 'United States Dollar', 'USD', '', '', 'HONEY Y LEE', 'Vendor', 
+
+Row 17,085: 27 columns
+  Sample: ['BOA Checking 2267', '1150040000', 'United States Dollar', 'USD', '', '', 'HONEY Y LEE', 'Vendor', 
+
+
+PARSE ERRORS: 0
+--------------------------------------------------------------------------------
+
+SKIPPED ROWS: 300,308
+--------------------------------------------------------------------------------
+Row 10,807: Cannot find Line JSON in 33 columns
+  Sample: ['', '', '5823.5', 'Metro Credit Union Checking...09', '1150040000']
+
+Row 10,808: Cannot find Line JSON in 33 columns
+  Sample: ['', '', '2315.65', 'Metro Credit Union Checking...09', '1150040000']
+
+Row 10,809: Cannot find Line JSON in 33 columns
+  Sample: ['', '', '28.11', 'Metro Credit Union Checking...09', '1150040000']
+
+Row 10,810: Cannot find Line JSON in 33 columns
+  Sample: ['', '', '54.39', 'Metro Credit Union Checking...09', '1150040000']
+
+Row 10,811: Cannot find Line JSON in 33 columns
+  Sample: ['', '', '57.0', 'Metro Credit Union Checking...09', '1150040000']
+
+Row 10,812: Cannot find Line JSON in 33 columns
+  Sample: ['', '', '1093.73', 'Metro Credit Union Checking...09', '1150040000']
+
+Row 10,813: Cannot find Line JSON in 33 columns
+  Sample: ['', '', '41.3', 'Metro Credit Union Checking...09', '1150040000']
+
+Row 10,814: Cannot find Line JSON in 33 columns
+  Sample: ['', '', '28.83', 'Metro Credit Union Checking...09', '1150040000']
+
+Row 10,815: Cannot find Line JSON in 33 columns
+  Sample: ['', '', '11.45', 'Metro Credit Union Checking...09', '1150040000']
+
+Row 10,816: Cannot find Line JSON in 33 columns
+  Sample: ['', '', '9.5', 'Metro Credit Union Checking...09', '1150040000']
+

@@ -1,0 +1,103 @@
+================================================================================
+QBO CATEGORY CONSOLIDATION - BALANCED APPROACH
+================================================================================
+Generated: 2025-10-06 13:48:22
+
+EXECUTIVE SUMMARY
+----------------------------------------
+Original categories: 63,931
+Consolidated categories: 202
+Reduction ratio: 316.5:1
+Target (500) achieved: YES
+
+COVERAGE ANALYSIS
+----------------------------------------
+Top  10 categories:  68.3% coverage
+Top  50 categories:  86.0% coverage
+Top 100 categories:  94.0% coverage
+Top 200 categories: 100.0% coverage
+
+90% coverage with top 71 categories
+
+TOP 50 CONSOLIDATED CATEGORIES
+----------------------------------------
+ 1. Numeric Entries                           2,502,954 (35.55%)
+ 2. Numeric_Entry                               657,487 ( 9.34%)
+ 3. Miscellaneous - Rare                        493,416 ( 7.01%)
+ 4. Vendor                                      481,853 ( 6.84%)
+ 5.                                             178,523 ( 2.54%)
+ 6. Supplies and Materials Cogs                 137,067 ( 1.95%)
+ 7. Meals and Entertainment                     103,347 ( 1.47%)
+ 8. Sales                                        89,772 ( 1.27%)
+ 9. Expenses                                     85,211 ( 1.21%)
+10. Code_5                                       76,691 ( 1.09%)
+11. Gas & Fuel                                   70,942 ( 1.01%)
+12. Contrators                                   58,205 ( 0.83%)
+13. Bank Charges                                 54,301 ( 0.77%)
+14. Office Supplies                              51,527 ( 0.73%)
+15. Shareholder Distributions                    51,491 ( 0.73%)
+16. 1099 Contrators                              48,864 ( 0.69%)
+17. Meals & Entertainment                        46,929 ( 0.67%)
+18. Software and Apps                            45,908 ( 0.65%)
+19. Supplies & Materials - Cogs                  43,535 ( 0.62%)
+20. Supplies & Materials                         41,529 ( 0.59%)
+21. Code_17                                      41,206 ( 0.59%)
+22. Repairs and Maintenance                      38,573 ( 0.55%)
+23. Dues and Subscriptions                       33,318 ( 0.47%)
+24. Code_13                                      33,192 ( 0.47%)
+25. Code_31                                      32,749 ( 0.47%)
+26. Services Income                              32,513 ( 0.46%)
+27. Dancestudio Pro Income                       31,712 ( 0.45%)
+28. Code_53                                      30,354 ( 0.43%)
+29. Code_40                                      28,021 ( 0.40%)
+30. Owner's Distributions                        26,384 ( 0.37%)
+31. Office Expensess/office Supplies             24,486 ( 0.35%)
+32. Vagaro Income                                24,048 ( 0.34%)
+33. Code_2.0                                     23,667 ( 0.34%)
+34. Advertising & Marketing                      23,464 ( 0.33%)
+35. Vehicle Repair & Maintenance                 22,479 ( 0.32%)
+36. Software & App                               22,187 ( 0.32%)
+37. Code_15                                      21,710 ( 0.31%)
+38. Code_6.0                                     21,078 ( 0.30%)
+39. Code_8                                       20,500 ( 0.29%)
+40. Code_11                                      20,205 ( 0.29%)
+41. Code_9.99                                    20,171 ( 0.29%)
+42. Code_20.0                                    19,812 ( 0.28%)
+43. Code_56                                      19,663 ( 0.28%)
+44. Code_47                                      19,136 ( 0.27%)
+45. Code_25.0                                    18,976 ( 0.27%)
+46. Code_50.0                                    18,574 ( 0.26%)
+47. Code_19                                      18,133 ( 0.26%)
+48. Code_30.0                                    17,837 ( 0.25%)
+49. Insurance                                    17,548 ( 0.25%)
+50. Code_6                                       17,068 ( 0.24%)
+
+CONSOLIDATION METHODS
+----------------------------------------
+tail_consolidation       : 61,931 categories
+fuzzy_match              : 1,641 categories
+semantic_group           : 115 categories
+top_category             : 100 categories
+top_normalized           : 100 categories
+kept_unique              : 27 categories
+categorized              : 17 categories
+
+ACCOUNTING GROUP DISTRIBUTION
+----------------------------------------
+Operating Expense        :  93.3%
+Cost of Goods Sold       :   3.3%
+Income                   :   3.3%
+Liabilities              :   0.1%
+Assets                   :   0.0%
+
+RECOMMENDATIONS
+----------------------------------------
+1. Review top 100 consolidated categories with domain experts
+2. Validate Income vs Expense classifications
+3. Consider sub-categories for high-volume 'Other' groups
+4. Test model performance with these categories
+5. Monitor and refine based on model accuracy
+
+================================================================================
+END OF REPORT
+================================================================================

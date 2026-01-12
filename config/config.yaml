@@ -1,0 +1,195 @@
+# QBO Transaction Categorization - Configuration File
+# Phase 1: MVP Development (3 months)
+
+project:
+  name: "qbo-transaction-categorization"
+  version: "0.1.0-mvp"
+  objective: "Classify transactions into top 500 Chart of Account categories"
+
+data:
+  # Raw data paths
+  raw_data: "merged_corrected.csv"  # Using corrected categories from Line JSON
+  sample_data: "qbo_10K_sample_original.csv"
+
+  # Processed data paths
+  processed_dir: "data/processed"
+  interim_dir: "data/interim"
+  category_mapping: "data/processed/category_mapping.csv"
+
+  # Data parameters
+  total_records: 1437440  # Note: reduced due to CSV parsing issues (original: 7298600)
+  sample_size: 1000000  # For EDA and development
+  random_state: 42
+
+target:
+  # Target variable
+  column_name: "Line_1_Category"
+
+  # Category consolidation goals
+  original_categories: 35824
+  target_categories: 500  # MVP goal: cover 90% of data
+  min_frequency: 10  # Minimum samples per category to include
+
+  # Exclusion rules (transactions to filter out)
+  exclude_patterns:
+    - "check_\\d+"
+    - "\\bdeposit\\b"
+    - "mobile deposit"
+    - "atm deposit"
+    - "atm withdrawal"
+    - "\\bwithdrawal\\b"
+    - "\\btransfers\\b"
+    - "\\btrnsfr\\b"
+    - "online transfers"
+    - "incoming wire"
+    - "wire out"
+  exclude_categories:
+    - "Ask Client"
+    - "ASK CLIENT"
+
+features:
+  # Text features
+  text_columns:
+    - "Line_1_Description"
+    - "PrivateNote"
+
+  # Metadata features
+  numeric_features:
+    - "Line_1_Amount"
+    - "TotalAmt"
+
+  categorical_features:
+    - "PaymentType"
+    - "TransactionType"
+    - "EntityRef_type"
+    - "AccountRef_name"
+
+  # Feature engineering
+  temporal_features:
+    - "txn_year"
+    - "txn_month"
+    - "txn_day_of_week"
+    - "txn_quarter"
+    - "is_month_end"
+    - "is_quarter_end"
+    - "is_weekend"
+    - "month_sin"
+    - "month_cos"
+
+  amount_features:
+    - "amount_log"
+    - "amount_category"
+    - "is_debit"
+
+  text_features:
+    - "text_length"
+    - "word_count"
+    # Keyword flags (expanded in preprocessing)
+
+preprocessing:
+  # Text cleaning
+  lowercase: true
+  remove_special_chars: true
+  remove_accents: true
+  max_text_length: 1000
+
+  # Missing value handling
+  fill_numeric: "median"  # or "mean", "zero"
+  fill_categorical: "unknown"
+
+  # TF-IDF parameters
+  tfidf:
+    max_features: 5000
+    ngram_range: [1, 3]
+    min_df: 5
+    max_df: 0.95
+
+model:
+  # Model selection strategy
+  baseline:
+    type: "lightgbm"
+    parameters:
+      n_estimators: 500
+      max_depth: 10
+      num_leaves: 50
+      learning_rate: 0.05
+      objective: "multiclass"
+      metric: "multi_logloss"
+      random_state: 42
+      verbose: -1
+
+  advanced:
+    type: "distilbert"
+    model_name: "distilbert-base-uncased"
+    max_length: 128
+    batch_size: 32
+    learning_rate: 0.00002
+    epochs: 3
+
+  # Success criteria
+  target_metrics:
+    baseline_accuracy: 0.70  # Week 3-4 goal
+    advanced_accuracy: 0.75  # Week 5-8 goal
+    top5_accuracy: 0.85      # Stretch goal
+
+training:
+  # Data splitting
+  train_size: 0.70
+  val_size: 0.15
+  test_size: 0.15
+  stratify: true
+
+  # Cross-validation
+  cv_folds: 5
+  cv_stratified: true
+
+  # Early stopping
+  early_stopping_rounds: 50
+
+  # Model checkpointing
+  checkpoint_dir: "models/checkpoints"
+  save_best_only: true
+
+evaluation:
+  # Metrics to track
+  metrics:
+    - "accuracy"
+    - "macro_f1"
+    - "weighted_f1"
+    - "top5_accuracy"
+
+  # Class-wise analysis
+  analyze_per_class: true
+  min_support: 10  # Minimum samples for per-class metrics
+
+  # Confusion matrix
+  save_confusion_matrix: true
+  top_n_categories: 50  # For visualization
+
+deployment:
+  # API configuration
+  api_framework: "fastapi"
+  host: "0.0.0.0"
+  port: 8000
+
+  # Model serving
+  model_format: "pkl"  # or "onnx", "torchscript"
+  max_batch_size: 32
+  timeout_seconds: 30
+
+  # Response format
+  return_top_n: 5
+  include_confidence: true
+  confidence_threshold: 0.5
+
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  log_dir: "logs"
+  log_file: "qbo_model.log"
+
+paths:
+  models: "models"
+  figures: "figures"
+  results: "results"
+  cache: ".cache"

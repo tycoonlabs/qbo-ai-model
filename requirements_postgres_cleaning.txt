@@ -1,0 +1,11 @@
+# Requirements for PostgreSQL Data Cleaning Pipeline
+# Install with: pip install -r requirements_postgres_cleaning.txt
+
+# Core dependencies
+pandas>=2.0.0
+numpy>=1.24.0
+psycopg2-binary>=2.9.0
+tqdm>=4.65.0
+
+# Optional but recommended
+python-dotenv>=1.0.0  # For environment variable management
