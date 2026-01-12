@@ -1,0 +1,61 @@
+# Large data files
+*.csv
+!qbo_10K_sample_original.csv
+*.csv.zip
+*.parquet
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+venv_new/
+.venv/
+env/
+ENV/
+
+# Logs
+*.log
+logs/
+
+# Models
+models/
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+docker/postgres/data/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Config with secrets
+.mcp.json
+config/*.json
+!config/example.json
+
+# Documentation
+docs/
